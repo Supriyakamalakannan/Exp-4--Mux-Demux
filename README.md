@@ -15,10 +15,12 @@ Boolean Functions
 <img width="575" height="65" alt="image" src="https://github.com/user-attachments/assets/04c2d90c-0b6b-4b35-b603-d0e10e1e4f00" />
 
 ## Design / RTL Program
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 132736" src="https://github.com/user-attachments/assets/9ccdfbc3-e17e-4a94-a681-63518362c888" />
 
-```
+
 ## **Testbench Program
 
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 132911" src="https://github.com/user-attachments/assets/880ffdde-f1d0-4d04-8406-1a04ca76d8fc" />
 
 
 ## Truth Table
